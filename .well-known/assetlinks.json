@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "org.doutrina.twa",
-        "sha256_cert_fingerprints": ["5D:D6:5F:62:EA:ED:B3:89:01:70:CB:3C:08:9B:D6:32:EF:4F:A1:12:B1:D3:81:05:EB:C8:54:22:32:FB:ED:E7"]
+        "sha256_cert_fingerprints": ["C2:9B:66:06:E0:AE:D9:BB:8A:88:36:B3:E4:4B:5B:70:9B:21:83:03:F4:EB:C9:17:ED:0E:BB:EE:6B:3D:59:F6"]
       }
     }]
